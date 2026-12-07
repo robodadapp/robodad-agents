@@ -1,5 +1,7 @@
 # RoboDad Agents
 
+Live app: [robodad.app](https://robodad.app) · Available on Google Play
+
 **Small, honest AI agents that do real jobs for two live apps: [RoboDad](https://robodad.app) and O.T.T.O: Otto's Puzzle Hunt.**
 
 RoboDad is "a dad to talk to, learn with and play against" for teens. O.T.T.O is its story-driven puzzle hunt spin-off, starring a one-of-a-kind toaster-shaped robot. These agents run the work behind them: writing the daily Shorts, building puzzle-hunt clues, reading the growth numbers, and being a safe chat companion.
