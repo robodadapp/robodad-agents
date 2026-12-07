@@ -1,0 +1,15 @@
+{
+  "title": "Three Blinks at Breakfast",
+  "mechanic": "caesar",
+  "story_setup": "Kai finds a sticky note on the fridge covered in nonsense letters. Otto's ring eyes blink, once, twice, three times, then he looks at the note and does his best innocent toaster face.",
+  "puzzle_text": "SDQFDNHV",
+  "answer": "PANCAKES",
+  "hints": [
+    "Otto never blinks for no reason. Count them.",
+    "Each letter on the note has moved forward in the alphabet by the same amount.",
+    "Move every letter back three. S becomes P."
+  ],
+  "difficulty": "easy",
+  "shift": 3,
+  "verified": true
+}

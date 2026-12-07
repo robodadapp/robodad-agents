@@ -1,0 +1,44 @@
+{
+  "title": "Three Hearts, Blue Blood",
+  "category": "animals",
+  "host_dad": "Gamer Dad",
+  "claim": "An octopus has three hearts and blue blood.",
+  "verdict": "FACT",
+  "lines": [
+    {
+      "speaker": "Dad",
+      "line": "Fun fact, kids. An octopus has three hearts. And blue blood."
+    },
+    {
+      "speaker": "Nova",
+      "line": "Okay. Dad Fact or Dad Lie?"
+    },
+    {
+      "speaker": "Leo",
+      "line": "Fact. Obviously. Octopuses are basically aliens."
+    },
+    {
+      "speaker": "Dad",
+      "line": "Fact! Two hearts pump blood through the gills, one pumps it round the body."
+    },
+    {
+      "speaker": "Dad",
+      "line": "And the blood is blue because it carries oxygen with copper, not iron."
+    },
+    {
+      "speaker": "Nova",
+      "line": "Fine. But I bet you can't tell me how many hearts it has."
+    }
+  ],
+  "description": "Dad says octopuses have three hearts. Nova isn't buying it. Fact or lie?",
+  "hashtags": [
+    "#DadFactOrDadLie",
+    "#RoboDad",
+    "#Octopus",
+    "#Shorts"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Octopus"
+  ],
+  "runtime_seconds": 25.2
+}

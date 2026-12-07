@@ -1,0 +1,45 @@
+{
+  "_note": "Hosts for the 'Dad Fact or Dad Lie?' Shorts. The dad's look changes with the subject of the fact.",
+  "default": {
+    "dad": "Influencer Dad",
+    "look": "ring light, phone on a selfie stick, matching tracksuit",
+    "energy": "hyped, over-confident, loves a dramatic pause"
+  },
+  "categories": {
+    "animals": {
+      "dad": "Gamer Dad",
+      "look": "headset around the neck, controller in hand",
+      "energy": "narrates facts like a boss-fight walkthrough"
+    },
+    "environment": {
+      "dad": "Bucket-Hat Dad",
+      "look": "bucket hat, reusable bottle, hiking sandals",
+      "energy": "calm, outdoorsy, slightly smug about recycling"
+    },
+    "history": {
+      "dad": "Bookworm Dad",
+      "look": "cardigan, reading glasses pushed up on his head",
+      "energy": "storyteller, loves a 'well, actually'"
+    },
+    "science": {
+      "dad": "Lab Dad",
+      "look": "lab goggles, coffee mug labelled 'not coffee'",
+      "energy": "excited, explains with his hands"
+    },
+    "food": {
+      "dad": "Chef Dad",
+      "look": "apron, spatula, a pan that is always sizzling",
+      "energy": "warm, puns about everything"
+    },
+    "sports": {
+      "dad": "Coach Dad",
+      "look": "whistle, clipboard, cap on backwards",
+      "energy": "motivational speech for every fact"
+    }
+  },
+  "cast": {
+    "Dad": "the host dad for this episode (voice: warm, mid-range)",
+    "Nova": "older sister, sceptical, calls 'Dad Fact or Dad Lie?' (voice: quick, dry)",
+    "Leo": "younger brother, believes everything (voice: bright, high energy)"
+  }
+}
